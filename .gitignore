@@ -1,0 +1,10 @@
+
+#Data
+
+data/
+*.parquet
+*.csv
+outputs/models/
+__pycache__/
+.ipynb_checkpoints
+
